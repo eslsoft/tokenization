@@ -11,8 +11,12 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"birpc": "^2.8.0",
 		"typescript": "^5.5.2",
 		"vitest": "~3.2.0",
 		"wrangler": "^4.50.0"
+	},
+	"dependencies": {
+		"compromise": "^14.14.4"
 	}
 }

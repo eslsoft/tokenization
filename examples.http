@@ -1,0 +1,106 @@
+### Basic - Single Sentence
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": ["Hello world!"]
+}
+
+### Multiple Sentences
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "I love learning new words.",
+    "This is a beautiful day!",
+    "She has been studying English for 5 years."
+  ]
+}
+
+### Vocabulary Lookup Use Case
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "The quick brown fox jumps over the lazy dog.",
+    "I can't believe it's already December!",
+    "She has been working at Microsoft for 3 years."
+  ]
+}
+
+### Words with Different Forms
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "running runs ran",
+    "beautiful beautifully",
+    "happy happiness happier happiest"
+  ]
+}
+
+### With Numbers and Dates
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "I was born on January 1, 2000.",
+    "The price is $99.99.",
+    "There are 365 days in a year."
+  ]
+}
+
+### With Pronouns and Function Words
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "I love you and he loves her.",
+    "This is amazing but that was terrible.",
+    "We are students and they are teachers."
+  ]
+}
+
+### Empty Array
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": []
+}
+
+### Mixed Content
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": [
+    "Steve Jobs founded Apple Inc. in Cupertino.",
+    "The company is now worth over $3 trillion!",
+    "Technology has changed our lives completely."
+  ]
+}
+
+### Error: Missing sentences field
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "text": "This is wrong format"
+}
+
+### Error: Not an array
+POST http://localhost:8787
+Content-Type: application/json
+
+{
+  "sentences": "Not an array"
+}
+
+### Error: Wrong HTTP method
+GET http://localhost:8787
