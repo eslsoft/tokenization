@@ -18,5 +18,14 @@
 	},
 	"dependencies": {
 		"compromise": "^14.14.4"
+	},
+	"packageManager": "pnpm@10.30.2",
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"esbuild",
+			"fsevents",
+			"sharp",
+			"workerd"
+		]
 	}
 }

@@ -173,16 +173,16 @@ curl -X POST http://localhost:8787 \
 
 ```bash
 # Install dependencies
-yarn install
+pnpm install
 
 # Run locally
-yarn dev
+pnpm dev
 
 # Deploy to Cloudflare
-yarn deploy
+pnpm run deploy
 
 # Run tests
-yarn test
+pnpm test
 ```
 
 ## Error Handling
